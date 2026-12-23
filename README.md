@@ -2,6 +2,9 @@
 
 **PENETRATION TESTING REPORT**
 
+**Training Lab Exercise.**
+This assessment was performed on a Networkwalks training target, within the program's authorised scope.
+"Mediroza General Hospital" is a simulated organisation used for leaning 
 PATIENT PORTAL & WEB APPLICATION ASSESSMENT — MEDIROZA GENERAL HOSPITAL
 
 W4-FINAL | CYBERSECURITY | NETWORKWALKS
